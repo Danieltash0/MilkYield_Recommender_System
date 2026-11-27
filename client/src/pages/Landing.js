@@ -21,7 +21,7 @@ const features = [
   { icon: 'pulse', title: 'Veterinary care', text: 'Health records and vet appointments, linked to each animal.' },
   { icon: 'checklist', title: 'Daily tasks', text: 'Assign feeding, cleaning and milking jobs and track them to done.' },
   { icon: 'lock', title: 'Role-based access', text: 'Each person sees and does only what their role allows.' },
-  { icon: 'trend', title: 'Milk yield recommender', soon: true, text: 'A per-cow forecast with an early alert when her yield drops.' }
+  { icon: 'trend', title: 'Milk yield recommender', text: 'A per-cow forecast with an early alert when her yield drops.' }
 ];
 
 const roles = [
@@ -53,7 +53,7 @@ const Landing = () => (
     <section className="lp-hero">
       <div className="lp-wrap lp-hero-inner">
         <div className="lp-hero-copy">
-          <p className="lp-eyebrow">Dairy farm management for Kenya</p>
+          <p className="lp-eyebrow">Dairy farm management for East Africa</p>
           <h1>Know every cow. <span className="lp-accent-text">Grow every litre.</span></h1>
           <p className="lp-hero-sub">
             DairyDan helps smallholder and mid-scale dairy farmers keep clean herd records, coordinate
@@ -121,6 +121,7 @@ const Landing = () => (
             <li key={f.title}>
               <span className="lp-feature-icon"><Icon name={f.icon} size={24} /></span>
               <div>
+                
                 <h3>{f.title}{f.soon && <span className="lp-tag">Coming next</span>}</h3>
                 <p>{f.text}</p>
               </div>
@@ -181,7 +182,7 @@ const Landing = () => (
     <footer className="lp-footer">
       <div className="lp-wrap lp-footer-inner">
         <span className="brand"><Logo />DairyDan</span>
-        <p>© {new Date().getFullYear()} DairyDan · Research project</p>
+        {/*<p>© {new Date().getFullYear()} DairyDan · Research project</p>*/}
       </div>
     </footer>
   </div>
